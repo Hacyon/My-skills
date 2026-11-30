@@ -4,6 +4,16 @@
 
 A skill for keeping an AI assistant's long-term memory slim and current: the main memory holds only current state, rules and an index; details live in topic files; deletions require the owner's numbered-list approval; and staleness is judged by hard/soft evidence signals, never by feel.
 
+## Introduction
+
+**slim-memory** is a long-term memory maintenance skill for AI assistants, distilled from a memory system that has been running in daily use for months — not designed on paper, but fixed, rule by rule, every time real memory went wrong.
+
+AI memory only ever grows. Left alone, it fills with superseded facts stated as current, finished tasks still listed as pending, and a main file too bloated for anyone — human or AI — to actually read. slim-memory attacks all three failure modes. The main memory holds only current state, standing rules, and an index; everything else is filed by topic, and daily logs are treated as raw records, never as current truth. New facts are written straight to where they belong — there is no staging inbox, because a staging inbox is where bloat starts.
+
+Deletion is governed, not improvised. Anything proposed for deletion goes on a numbered list — keep / deletable / completed / needs confirmation — and nothing is deleted until the owner circles the numbers. Staleness is judged by evidence, not vibes: hard signals (an expiry date passed, the owner changed their mind, a newer sourced fact, a method proven not to work) are acted on immediately, soft signals (not mentioned in a while, "feels old") only ever reach a to-verify list. One deliberate exception: values formally retracted by their source are deleted outright, note and all — leaving them in place is how they get used again by accident.
+
+A weekly cleanup ties it together, with before-and-after counts reconciled so every change can be explained. The result is a memory that stays small enough to read, current enough to trust, and safe enough to maintain automatically.
+
 ## 它解决什么
 
 AI 助手的记忆只进不出，用久了必然出问题：旧说法当现行、办完的事还当待办、主文件越攒越厚以至于没人（和 AI）愿意读。本 skill 来自一套真实运行数月的记忆系统，给它立三条主规矩：
